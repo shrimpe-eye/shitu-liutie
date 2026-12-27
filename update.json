@@ -1,9 +1,9 @@
 {
   "liutie": {
-    "versionCode": 82,
-    "versionName": "1.0.0",
-    "url": "https://github.com/shrimpe-eye/shitu-liutie/releases/download/liutie-v1.0.0/liutie-1.0.0.apk",
-    "notes": "留帖 1.0.0 正式版：印丝儿/叉帖子存档、本地搜索、中文显示。"
+    "versionCode": 83,
+    "versionName": "1.0.1",
+    "url": "https://github.com/shrimpe-eye/shitu-liutie/releases/download/liutie-v1.0.1/liutie-1.0.1.apk",
+    "notes": "更新检测优化：检测状态提示，下载可取消。"
   },
   "shitu": {
     "versionCode": 7,
