@@ -1,0 +1,14 @@
+{
+  "liutie": {
+    "versionCode": 80,
+    "versionName": "0.87",
+    "url": "https://github.com/shrimpe-eye/shitu-liutie/releases/download/liutie-v0.87/liutie-0.87.apk",
+    "notes": "新增在线更新；修复选日期、预览加载框等小问题。"
+  },
+  "shitu": {
+    "versionCode": 5,
+    "versionName": "1.0.3",
+    "url": "https://github.com/shrimpe-eye/shitu-liutie/releases/download/shitu-v1.0.3/shitu-1.0.3.apk",
+    "notes": "新增在线更新；修复激活标记文件问题。"
+  }
+}
