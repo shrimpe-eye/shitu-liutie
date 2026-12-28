@@ -1,14 +1,1 @@
-{
-  "liutie": {
-    "versionCode": 83,
-    "versionName": "1.0.1",
-    "url": "https://github.com/shrimpe-eye/shitu-liutie/releases/download/liutie-v1.0.1/liutie-1.0.1.apk",
-    "notes": "更新检测优化：检测状态提示，下载可取消。"
-  },
-  "shitu": {
-    "versionCode": 7,
-    "versionName": "1.0.5",
-    "url": "https://github.com/shrimpe-eye/shitu-liutie/releases/download/shitu-v1.0.5/shitu-1.0.5.apk",
-    "notes": "标题栏显示版本号，有新版时点版本号即可更新；已登录点入口不再进网页。"
-  }
-}
+{"liutie": {"versionCode": 84, "versionName": "1.0.2", "url": "https://github.com/shrimpe-eye/shitu-liutie/releases/download/liutie-v1.0.2/liutie-1.0.2.apk", "notes": "修复四项bug，优化两项体验。"}, "shitu": {"versionCode": 7, "versionName": "1.0.5", "url": "https://github.com/shrimpe-eye/shitu-liutie/releases/download/shitu-v1.0.5/shitu-1.0.5.apk", "notes": "标题栏显示版本号，有新版时点版本号即可更新；已登录点入口不再进网页。"}}
